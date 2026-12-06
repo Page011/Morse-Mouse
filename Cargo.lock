@@ -16,7 +16,14 @@ name = "morseMouse"
 version = "0.1.0"
 dependencies = [
  "inputkit",
+ "morsify",
 ]
+
+[[package]]
+name = "morsify"
+version = "0.2.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "6ae086a18061c78bcc4bdd8ee3888a63b11039723386503beb7bdac53dd26b9d"
 
 [[package]]
 name = "proc-macro2"

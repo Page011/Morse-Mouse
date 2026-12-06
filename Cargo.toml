@@ -5,3 +5,4 @@ edition = "2024"
 
 [dependencies]
 inputkit = "0.1.0"
+morsify = "0.2.0"
