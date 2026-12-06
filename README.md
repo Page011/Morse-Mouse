@@ -2,7 +2,7 @@
 
 An easy way to type text and numbers entirely on your mouse.
 
-| | | |
+| Key | Character | Type |
 | --- | --- | --- |
 | Left Click | '.' | dot |
 | Long Left Click | ' ' | Seperator |
