@@ -2,6 +2,8 @@
 
 An easy way to type text and numbers entirely on your mouse.
 
+| | | |
+| --- | --- | --- |
 | Left Click | '.' | dot |
 | Long Left Click | ' ' | Seperator |
 | Right Click | '-' | Dash |
